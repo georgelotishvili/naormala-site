@@ -29,7 +29,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Noto+Sans+Georgian:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="../style.css?v=3" />
+  <link rel="stylesheet" href="../style.css?v=4" />
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -286,6 +286,11 @@
             </div>
             <h3 data-i18n="srv_3_t">ავტომატიზაცია და AI ინტეგრაციები</h3>
             <p data-i18n="srv_3_d">თემატური AI ასისტენტები, ავტომატური შეტყობინებები, მონაცემთა დამუშავება და API ინტეგრაციები, მორგებული თქვენს საიტებსა და შიდა სისტემებზე.</p>
+            <div class="tag-cloud tag-cloud-muted mono">
+              <span>API ინტეგრაცია</span>
+              <span>ჭკვიანი ძებნა</span>
+              <span>შეტყობინებები</span>
+            </div>
           </div>
 
           <div class="bento-card bento-narrow spotlight reveal">
@@ -294,6 +299,11 @@
             </div>
             <h3 data-i18n="srv_2_t">ინდივიდუალური ბიზნეს-პროგრამები</h3>
             <p data-i18n="srv_2_d">შიდა სამუშაო პროცესების სისტემები, დოკუმენტების აღრიცხვა, შესაბამისობის დაფები, ავტომატიზაცია და CSV/PDF რეპორტინგი.</p>
+            <div class="tag-cloud tag-cloud-muted mono">
+              <span>სამართავი დაფები</span>
+              <span>CSV / PDF ექსპორტი</span>
+              <span>როლების მართვა</span>
+            </div>
           </div>
 
           <div class="bento-card bento-wide bento-process spotlight reveal">
@@ -566,17 +576,31 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <div class="footer-brand-wrap">
-        <img src="../favicon.svg" alt="" width="24" height="24" />
-        <span class="footer-name">Naormala</span>
-        <span class="footer-copy" data-i18n="footer_copy">© 2026 Naormala · გიორგი ლოთიშვილი · თბილისი, საქართველო</span>
+      <div class="footer-top">
+        <div class="footer-brand-wrap">
+          <img src="../favicon.svg" alt="" width="24" height="24" />
+          <span class="footer-name">Naormala</span>
+          <span class="footer-copy" data-i18n="footer_copy">© 2026 Naormala · გიორგი ლოთიშვილი · თბილისი, საქართველო</span>
+        </div>
+        <a href="mailto:support@naormala.com" class="footer-email">support@naormala.com</a>
       </div>
-      <div class="footer-links">
-        <a href="privacy.html" data-i18n="f_site_priv">საიტის კონფიდენციალურობა</a>
-        <a href="https://georgelotishvili.github.io/policy-impact/privacy.html" target="_blank" rel="noopener" data-i18n="f_pi_priv">Policy Impact კონფიდენციალურობა</a>
-        <a href="https://georgelotishvili.github.io/policy-impact/eula.html" target="_blank" rel="noopener" data-i18n="f_pi_eula">Policy Impact EULA</a>
-        <a href="https://georgelotishvili.github.io/page-approval-pro/privacy.html" target="_blank" rel="noopener" data-i18n="f_pap_priv">Page Approval Pro კონფიდენციალურობა</a>
-        <a href="https://georgelotishvili.github.io/page-approval-pro/eula.html" target="_blank" rel="noopener" data-i18n="f_pap_eula">Page Approval Pro EULA</a>
+      <div class="footer-bottom">
+        <div class="footer-links">
+          <a href="privacy.html" data-i18n="f_site_priv">საიტის კონფიდენციალურობა</a>
+          <span class="footer-group">
+            <span class="footer-group-label">Policy Impact:</span>
+            <a href="https://georgelotishvili.github.io/policy-impact/privacy.html" target="_blank" rel="noopener">კონფიდენციალურობა</a>
+            <span aria-hidden="true">·</span>
+            <a href="https://georgelotishvili.github.io/policy-impact/eula.html" target="_blank" rel="noopener">EULA</a>
+          </span>
+          <span class="footer-group">
+            <span class="footer-group-label">Page Approval Pro:</span>
+            <a href="https://georgelotishvili.github.io/page-approval-pro/privacy.html" target="_blank" rel="noopener">კონფიდენციალურობა</a>
+            <span aria-hidden="true">·</span>
+            <a href="https://georgelotishvili.github.io/page-approval-pro/eula.html" target="_blank" rel="noopener">EULA</a>
+          </span>
+        </div>
+        <a href="../" class="footer-lang" hreflang="en" lang="en">English version</a>
       </div>
     </div>
   </footer>
@@ -587,6 +611,6 @@
     <img id="lightbox-img" src="" alt="" />
   </div>
 
-  <script src="../script.js?v=3"></script>
+  <script src="../script.js?v=4"></script>
 </body>
 </html>
