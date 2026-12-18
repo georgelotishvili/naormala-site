@@ -161,10 +161,12 @@ if (menuToggle && mobileMenu) {
 const lightbox = document.getElementById('lightbox');
 const lightboxImg = document.getElementById('lightbox-img');
 const lightboxClose = document.getElementById('lightbox-close');
+const zoomButton = document.getElementById('lightbox-zoom');
+const canvas = document.getElementById('lightbox-canvas');
 const bgRegions = Array.from(document.querySelectorAll('header, main, footer'));
 let lastZoomTrigger = null;
 
-if (lightbox && lightboxImg && lightboxClose) {
+if (lightbox && lightboxImg && lightboxClose && zoomButton && canvas) {
   const setBackgroundInert = (state) => {
     document.body.classList.toggle('lightbox-open', state);
     bgRegions.forEach((el) => {
@@ -185,30 +187,60 @@ if (lightbox && lightboxImg && lightboxClose) {
     lastZoomTrigger = null;
   };
 
+  // On phones the full page is too small to read. Start on the same
+  // detail shown in the preview, with an option to fit the whole screenshot.
+  const setZoom = (enlarged) => {
+    canvas.classList.toggle('is-zoomed', enlarged);
+    const labels = currentLang === 'ka'
+      ? ['გადიდება', 'ეკრანზე მორგება']
+      : ['Zoom in', 'Fit to screen'];
+    zoomButton.textContent = labels[enlarged ? 1 : 0];
+    if (enlarged) {
+      const focusX = Number(lastZoomTrigger.dataset.focusX);
+      const focusY = Number(lastZoomTrigger.dataset.focusY);
+      // Keep the left edge of the policy dialog in view on narrow phones.
+      const leftEdge = Number(lastZoomTrigger.dataset.leftEdge ?? 1);
+      const centered = lightboxImg.clientWidth * focusX - canvas.clientWidth / 2;
+      canvas.scrollLeft = lightboxImg.offsetLeft + Math.min(centered, lightboxImg.clientWidth * leftEdge);
+      canvas.scrollTop = lightboxImg.offsetTop + lightboxImg.clientHeight * focusY - canvas.clientHeight / 2;
+    }
+  };
+
   document.querySelectorAll('.zoom-btn').forEach((btn) => {
     btn.addEventListener('click', () => {
-      const src = btn.getAttribute('data-zoom-src');
-      if (!src) return;
+      const preview = btn.querySelector('img');
+      if (!preview || !btn.dataset.zoomSrc) return;
       lastZoomTrigger = btn;
-      lightboxImg.src = src;
-      lightboxImg.alt = btn.getAttribute('data-zoom-alt') || '';
+      // Use the declared dimensions to position the image before it decodes.
+      lightboxImg.width = Number(preview.getAttribute('width'));
+      lightboxImg.height = Number(preview.getAttribute('height'));
+      lightboxImg.style.setProperty('--image-width', lightboxImg.width + 'px');
+      lightboxImg.src = btn.dataset.zoomSrc;
+      lightboxImg.alt = btn.dataset.zoomAlt || '';
       lightbox.hidden = false;
       setBackgroundInert(true);
-      lightboxClose.focus();
+      setZoom(canvas.clientWidth < 1160 || canvas.clientHeight < 490);
+      lightboxClose.focus({ preventScroll: true });
     });
   });
 
+  zoomButton.addEventListener('click', () => setZoom(!canvas.classList.contains('is-zoomed')));
   lightboxClose.addEventListener('click', closeLightbox);
   lightbox.addEventListener('click', (e) => {
-    if (e.target === lightbox) closeLightbox();
+    if (e.target === lightbox || e.target === canvas) closeLightbox();
   });
   document.addEventListener('keydown', (e) => {
     if (lightbox.hidden) return;
     if (e.key === 'Escape') {
       closeLightbox();
+    } else if (['ArrowLeft', 'ArrowRight', 'ArrowUp', 'ArrowDown'].includes(e.key)) {
+      e.preventDefault();
+      const horizontal = e.key === 'ArrowLeft' || e.key === 'ArrowRight';
+      const step = e.key === 'ArrowLeft' || e.key === 'ArrowUp' ? -100 : 100;
+      canvas.scrollBy(horizontal ? step : 0, horizontal ? 0 : step);
     } else if (e.key === 'Tab') {
       e.preventDefault();
-      lightboxClose.focus();
+      (document.activeElement === lightboxClose ? zoomButton : lightboxClose).focus();
     }
   });
 }

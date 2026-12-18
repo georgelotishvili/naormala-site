@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 156" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <linearGradient id="glass" x2=".85" y2="1">
+      <stop stop-color="#fff"/>
+      <stop offset=".52" stop-color="#edf5ff" stop-opacity=".95"/>
+      <stop offset="1" stop-color="#c8dbff" stop-opacity=".88"/>
+    </linearGradient>
+    <linearGradient id="blue" x2=".85" y2="1">
+      <stop stop-color="#64c4ff"/>
+      <stop offset=".55" stop-color="#387cff"/>
+      <stop offset="1" stop-color="#2455d5"/>
+    </linearGradient>
+    <radialGradient id="shadow">
+      <stop stop-color="#3974ed" stop-opacity=".24"/>
+      <stop offset="1" stop-color="#3974ed" stop-opacity="0"/>
+    </radialGradient>
+
+    <g id="node">
+      <ellipse cy="8" rx="30" ry="14" fill="url(#shadow)"/>
+      <path d="m-19 0 19-9 19 9v6L0 15-19 6Z" fill="#bdd6ff" stroke="#6594ed"/>
+      <path d="m0 9 19-9v6L0 15Z" fill="#7ca8f7"/>
+      <path d="M-19 0 0-9 19 0 0 9Z" fill="url(#glass)" stroke="#4677e0"/>
+      <ellipse rx="7.5" ry="3.8" fill="currentColor" stroke="white"/>
+    </g>
+  </defs>
+  <g stroke="#7599e8" stroke-width=".85">
+    <path opacity=".4" stroke-dasharray="3 5" d="M24 81 171 10M296 81 149 10M25 86l128 61M295 86l-128 61M160 4v143M75 20v110M245 20v110"/>
+    <path d="M71 56.5h8m-4-4v8M241 110h8m-4-4v8M156 15h8m-4-4v8"/>
+  </g>
+  <ellipse cx="160" cy="95" rx="101" ry="42" fill="url(#shadow)"/>
+  <!-- Tracks follow the axes of the chip. -->
+  <g stroke="#628ce9" stroke-width="1.6">
+    <path d="M75 36 45 51l44 21 11-5 20 10M245 36l30 15-44 21-11-5-20 10"/>
+    <path d="M59 103 87 89l10 5 20-10M261 103 233 89l-10 5-20-10M160 131v-28"/>
+    <path d="m75 36 58 28M245 36l-58 28" stroke="#a5bcf8"/>
+  </g>
+  <g fill="#1bc5a1" stroke="white">
+    <circle cx="66" cy="61" r="3.5"/>
+    <circle cx="243" cy="94" r="3.5"/>
+  </g>
+  <use href="#node" x="75" y="36" color="#16bfa2"/>
+  <use href="#node" x="245" y="36" color="#356df0"/>
+  <use href="#node" x="59" y="103" color="#356df0"/>
+  <use href="#node" x="261" y="103" color="#16bfa2"/>
+  <use href="#node" x="160" y="131" color="#356df0"/>
+  <g stroke="#5883e8">
+    <path d="m97 82 63-30 63 30v6l-63 30-63-30Z" fill="#a9c9ff"/>
+    <path d="m97 82 63-30 63 30-63 30Z" fill="url(#glass)"/>
+    <path d="m97 70 63-30 63 30v6l-63 30-63-30Z" fill="#bcd6ff"/>
+    <path d="m97 70 63-30 63 30-63 30Z" fill="url(#glass)"/>
+    <path d="M223 82v6l-63 30v-6ZM223 70v6l-63 30v-6Z" fill="#739cf4"/>
+    <path d="M97 56l63-30 63 30v8l-63 30-63-30Z" fill="#3266d4"/>
+    <path d="m97 56 63 30v8L97 64Z" fill="#69a3fb"/>
+    <path d="m97 56 63-30 63 30-63 30Z" fill="url(#blue)" stroke="#2d5ed6" stroke-width="1.25"/>
+    <path d="m106 56 54-25.7L214 56l-54 25.7Z" stroke="white" stroke-opacity=".55"/>
+  </g>
+  <path d="M154 40q3 15 29 17-26 2-29 17-3-15-29-17 26-2 29-17Z" fill="white"/>
+  <path d="M178 40q1 6 11 7-10 1-11 7-1-6-11-7 10-1 11-7Z" fill="#78ffdc"/>
+  <path d="m108 65 5 2.4m4 1.9 5 2.4m4 1.9 5 2.4" stroke="#d6e9ff" stroke-width="2"/>
+</svg>

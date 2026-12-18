@@ -29,7 +29,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Noto+Sans+Georgian:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="../style.css?v=4" />
+  <link rel="stylesheet" href="../style.css?v=8" />
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -108,62 +108,36 @@
             <span class="pulse-dot" aria-hidden="true"></span>
             <span class="mono" data-i18n="hero_eyebrow">პროგრამული უზრუნველყოფის სტუდია · თბილისი</span>
           </div>
-          <h1 data-i18n="hero_title">პროგრამები და საიტები არქიტექტურული სიზუსტით.</h1>
-          <p class="hero-subtitle" data-i18n="hero_subtitle">Naormala დამოუკიდებელი სტუდიაა თბილისში. ვამზადებთ თანამედროვე საიტებს, ვებ-პლატფორმებსა და ბიზნეს-პროგრამებს — ასევე ვქმნით საკუთარ Confluence Cloud აპებს, სადაც მონაცემები სრულად Atlassian-ში რჩება.</p>
+          <h1 data-i18n="hero_title">პროგრამები და საიტები არქიტექტურული <span>სიზუსტით.</span></h1>
+          <p class="hero-subtitle" data-i18n="hero_subtitle">ვქმნით ვებპლატფორმებს, თქვენს ბიზნესზე მორგებულ პროგრამებს და საკუთარ აპებს Confluence Cloud-ისთვის.</p>
           <div class="hero-actions">
             <a href="#portfolio" class="btn btn-primary">
               <span data-i18n="hero_cta_work">პროექტების ნახვა</span>
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
             </a>
-            <a href="#apps" class="btn btn-glass" data-i18n="hero_cta_apps">ჩვენი Confluence აპები</a>
-            <a href="#contact" class="btn btn-glass hero-order-btn" data-i18n="hero_cta_order">პროექტის შეკვეთა</a>
-          </div>
-
-          <div class="hero-metrics">
-            <div class="metric">
-              <span class="metric-val">3</span>
-              <span class="metric-lbl" data-i18n="m1_lbl">მოქმედი საიტი</span>
-            </div>
-            <div class="metric-sep" aria-hidden="true"></div>
-            <div class="metric">
-              <span class="metric-val">2</span>
-              <span class="metric-lbl" data-i18n="m2_lbl">აპი განხილვაში</span>
-            </div>
-            <div class="metric-sep" aria-hidden="true"></div>
-            <div class="metric">
-              <span class="metric-val">0</span>
-              <span class="metric-lbl" data-i18n="m3_lbl">გარე სერვერი (აპებში)</span>
-            </div>
+            <a href="#contact" class="btn btn-glass" data-i18n="hero_cta_order">პროექტის განხილვა</a>
           </div>
         </div>
 
-        <div class="hero-visual reveal is-visible" aria-hidden="true">
+        <div class="hero-visual" aria-hidden="true">
           <div class="visual-stage">
             <img src="../assets/hero-glass.webp" alt="" width="1059" height="622" class="hero-art" fetchpriority="high" />
-            <div class="float-chip chip-top">
-              <span class="chip-dot emerald"></span>
-              <div>
-                <span class="chip-title mono" data-i18n="chip_1_t">მოქმედია</span>
-                <span class="chip-sub" data-i18n="chip_1">3 რეალური ვებ-საიტი</span>
-              </div>
-            </div>
-            <div class="float-chip chip-bottom">
-              <span class="chip-dot blue"></span>
-              <div>
-                <span class="chip-title mono" data-i18n="chip_2_t">CONFLUENCE CLOUD</span>
-                <span class="chip-sub" data-i18n="chip_2">2 აპი განხილვაში</span>
-              </div>
-            </div>
+            <img src="../assets/hero-drawing.svg" class="hero-drawing" alt="" width="1059" height="622" />
           </div>
         </div>
       </div>
 
-      <div class="telemetry-bar">
-        <div class="container telemetry-inner mono">
-          <span data-i18n="tel_1">01 / ვებ-პლატფორმები</span>
-          <span data-i18n="tel_2">02 / ბიზნეს-პროგრამები</span>
-          <span data-i18n="tel_3">03 / AI და ავტომატიზაცია</span>
-          <span class="telemetry-coord">TBS · 41.72° N, 44.78° E</span>
+      <div class="hero-strip">
+        <div class="container hero-metrics">
+          <a class="metric" href="#portfolio">
+            <span class="metric-val">3</span>
+            <span data-i18n="m1_lbl">მოქმედი საიტი</span>
+          </a>
+          <a class="metric" href="#apps">
+            <span class="metric-val">2</span>
+            <span data-i18n="m2_lbl">აპი განხილვაში</span>
+          </a>
+          <span class="telemetry-coord mono">TBS · 41.72° N, 44.78° E</span>
         </div>
       </div>
     </section>
@@ -174,10 +148,35 @@
         <div class="section-head reveal">
           <span class="section-index mono" data-i18n="port_index">01 / პორტფოლიო</span>
           <h2 data-i18n="port_title">შესრულებული ვებ-პროექტები</h2>
-          <p class="section-desc" data-i18n="port_desc">Naormala-ს მიერ შექმნილი და ამჟამად საჯაროდ მოქმედი ვებ-საიტები და პლატფორმები.</p>
+          <p class="section-desc" data-i18n="port_desc">არქიტექტორებისთვის შევქმენით სასწავლო პლატფორმა, სერტიფიცირების პორტალი და სტუდიის ვებსაიტი.</p>
         </div>
 
         <div class="portfolio-grid">
+          <!-- gipc.ge -->
+          <a href="https://gipc.ge" target="_blank" rel="noopener" class="project-card project-featured reveal">
+            <div class="project-shot">
+              <div class="mini-chrome mini-chrome-dark">
+                <span class="wd"></span><span class="wd"></span><span class="wd"></span>
+                <span class="mini-url mono">gipc.ge</span>
+              </div>
+              <div class="shot-wrap">
+                <img src="../assets/gipc-ge.webp" alt="არქიტექტორთა გამოცდისთვის მოსამზადებელი პლატფორმა gipc.ge" width="960" height="600" loading="lazy" />
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="project-tag" data-i18n="p2_tag">საგამოცდო პლატფორმა</span>
+                <span class="status-pill status-green" data-i18n="p2_status">მოქმედია</span>
+              </div>
+              <h3>GIPC Exam Prep &amp; Courses</h3>
+              <p data-i18n="p2_desc">არქიტექტორები ვიდეოგაკვეთილებით სწავლობენ სამშენებლო ნორმებს, ეძებენ კითხვებს ბაზაში და საცდელად აბარებენ გამოცდის თეორიულ და პრაქტიკულ ნაწილებს.</p>
+              <span class="visit-link">
+                <span data-i18n="visit_gipc">გადასვლა gipc.ge</span>
+                <span aria-hidden="true">↗</span>
+              </span>
+            </div>
+          </a>
+
           <!-- gipc.org.ge -->
           <a href="https://gipc.org.ge" target="_blank" rel="noopener" class="project-card reveal">
             <div class="project-shot">
@@ -195,34 +194,9 @@
                 <span class="status-pill status-amber" data-i18n="p1_status">მოქმედია · სატესტო</span>
               </div>
               <h3>GIPC Certification Platform</h3>
-              <p data-i18n="p1_desc">საქართველოს პროფესიული სერტიფიცირების ინსტიტუტის არქიტექტორთა სერტიფიცირების პორტალი — რეესტრით, მომხმარებლის კაბინეტითა და AI ასისტენტით.</p>
+              <p data-i18n="p1_desc">საქართველოს პროფესიული სერტიფიცირების ინსტიტუტის პორტალი არქიტექტორთა რეესტრით, პირადი კაბინეტითა და AI ასისტენტით.</p>
               <span class="visit-link">
                 <span data-i18n="visit_site">გადასვლა gipc.org.ge</span>
-                <span aria-hidden="true">↗</span>
-              </span>
-            </div>
-          </a>
-
-          <!-- gipc.ge -->
-          <a href="https://gipc.ge" target="_blank" rel="noopener" class="project-card reveal">
-            <div class="project-shot">
-              <div class="mini-chrome mini-chrome-dark">
-                <span class="wd"></span><span class="wd"></span><span class="wd"></span>
-                <span class="mini-url mono">gipc.ge</span>
-              </div>
-              <div class="shot-wrap">
-                <img src="../assets/gipc-ge.webp" alt="არქიტექტორთა გამოცდისთვის მოსამზადებელი პლატფორმა gipc.ge" width="960" height="600" loading="lazy" />
-              </div>
-            </div>
-            <div class="project-body">
-              <div class="project-meta">
-                <span class="project-tag" data-i18n="p2_tag">საგამოცდო პლატფორმა</span>
-                <span class="status-pill status-green" data-i18n="p2_status">მოქმედია</span>
-              </div>
-              <h3>GIPC Exam Prep &amp; Courses</h3>
-              <p data-i18n="p2_desc">სასერტიფიკაციო გამოცდის მოსამზადებელი პლატფორმა — თეორიული და პრაქტიკული სიმულაციებით, კითხვების ბაზით, ვიდეო გაკვეთილებით, ნორმატიული PDF-ებით და ვაკანსიებით.</p>
-              <span class="visit-link">
-                <span data-i18n="visit_gipc">გადასვლა gipc.ge</span>
                 <span aria-hidden="true">↗</span>
               </span>
             </div>
@@ -245,7 +219,7 @@
                 <span class="status-pill status-green" data-i18n="p3_status">მოქმედია</span>
               </div>
               <h3>Archub Studio</h3>
-              <p data-i18n="p3_desc">CAD-სტილის საიტი თბილისის არქიტექტურული პროექტირების, 3D ვიზუალიზაციის, 41-ე დადგენილების შეფასებისა და ენერგოეფექტურობის სერტიფიცირების სტუდიისთვის.</p>
+              <p data-i18n="p3_desc">თბილისის არქიტექტურული სტუდიის პორტფოლიო CAD-ის სტილში. საიტზე წარმოდგენილია პროექტები, 3D ვიზუალიზაციები და ენერგოეფექტურობის სერტიფიცირების სერვისი.</p>
               <span class="visit-link">
                 <span data-i18n="visit_archub">გადასვლა archub.ge</span>
                 <span aria-hidden="true">↗</span>
@@ -256,62 +230,39 @@
       </div>
     </section>
 
-    <!-- 02 / SERVICES: BENTO GRID -->
+    <!-- 02 / SERVICES -->
     <section id="services" class="section section-muted">
       <div class="container">
         <div class="section-head reveal">
           <span class="section-index mono" data-i18n="srv_index">02 / სერვისები</span>
-          <h2 data-i18n="srv_title">საიტებისა და პროგრამების დამზადება</h2>
-          <p class="section-desc" data-i18n="srv_desc">ვქმნით სწრაფ ვებ-საიტებს, სპეციალიზებულ ვებ-პლატფორმებს და რეალურ სამუშაო პროცესებზე მორგებულ შიდა პროგრამებს.</p>
+          <h2 data-i18n="srv_title">რას ვქმნით</h2>
+          <p class="section-desc" data-i18n="srv_desc">ვქმნით როგორც საჯარო საიტებს, ისე პროგრამებს თქვენი გუნდის ყოველდღიური სამუშაოსთვის.</p>
         </div>
 
         <div class="bento-grid">
-          <div class="bento-card bento-wide bento-featured spotlight reveal">
-            <div class="bento-icon" aria-hidden="true">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
-            </div>
+          <div class="bento-card spotlight reveal">
+            <img class="service-art" src="../assets/service-web.svg" width="320" height="156" loading="lazy" alt="" />
             <h3 data-i18n="srv_1_t">საიტები და ვებ-პლატფორმები</h3>
-            <p data-i18n="srv_1_d">ადაპტური კორპორატიული საიტები, პროფესიული რეესტრები, სასერტიფიკაციო და საგამოცდო პლატფორმები, მომხმარებლის კაბინეტები — სუფთა ტიპოგრაფიითა და საიმედო არქიტექტურით.</p>
-            <div class="tag-cloud mono">
-              <span data-i18n="t_portals">პორტალები და რეესტრები</span>
-              <span data-i18n="t_exams">გამოცდის სიმულაცია</span>
-              <span data-i18n="t_corp">კორპორატიული საიტები</span>
-              <span data-i18n="t_ai">AI ასისტენტები</span>
-            </div>
+            <p data-i18n="srv_1_d">კომპანიის საიტები, რეესტრები ძებნის ფუნქციით და სასწავლო პლატფორმები პირადი კაბინეტებითა და საცდელი გამოცდებით.</p>
           </div>
 
-          <div class="bento-card bento-narrow spotlight reveal">
-            <div class="bento-icon" aria-hidden="true">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
-            </div>
-            <h3 data-i18n="srv_3_t">ავტომატიზაცია და AI ინტეგრაციები</h3>
-            <p data-i18n="srv_3_d">თემატური AI ასისტენტები, ავტომატური შეტყობინებები, მონაცემთა დამუშავება და API ინტეგრაციები, მორგებული თქვენს საიტებსა და შიდა სისტემებზე.</p>
-            <div class="tag-cloud tag-cloud-muted mono">
-              <span>API ინტეგრაცია</span>
-              <span>ჭკვიანი ძებნა</span>
-              <span>შეტყობინებები</span>
-            </div>
+          <div class="bento-card spotlight reveal">
+            <img class="service-art" src="../assets/service-automation.svg" width="320" height="156" loading="lazy" alt="" />
+            <h3 data-i18n="srv_3_t">AI და ავტომატიზაცია</h3>
+            <p data-i18n="srv_3_d">API-ით ვაკავშირებთ თქვენს სისტემებს და ვამატებთ AI ასისტენტებს, ჭკვიან ძებნასა და ავტომატურ შეტყობინებებს.</p>
           </div>
 
-          <div class="bento-card bento-narrow spotlight reveal">
-            <div class="bento-icon" aria-hidden="true">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
-            </div>
-            <h3 data-i18n="srv_2_t">ინდივიდუალური ბიზნეს-პროგრამები</h3>
-            <p data-i18n="srv_2_d">შიდა სამუშაო პროცესების სისტემები, დოკუმენტების აღრიცხვა, შესაბამისობის დაფები, ავტომატიზაცია და CSV/PDF რეპორტინგი.</p>
-            <div class="tag-cloud tag-cloud-muted mono">
-              <span>სამართავი დაფები</span>
-              <span>CSV / PDF ექსპორტი</span>
-              <span>როლების მართვა</span>
-            </div>
+          <div class="bento-card spotlight reveal">
+            <img class="service-art" src="../assets/service-software.svg" width="320" height="156" loading="lazy" alt="" />
+            <h3 data-i18n="srv_2_t">პროგრამები ბიზნესისთვის</h3>
+            <p data-i18n="srv_2_d">მართეთ დოკუმენტები და წვდომის უფლებები ერთ სივრცეში. ჩამოტვირთეთ ანგარიშები CSV ან PDF ფორმატში.</p>
           </div>
 
-          <div class="bento-card bento-wide bento-process spotlight reveal">
+          <div class="bento-process reveal">
             <div class="process-head">
               <h3 data-i18n="proc_title">როგორ ვმუშაობთ</h3>
-              <span class="mono process-note" data-i18n="proc_note">პირდაპირ · დამფუძნებელთან</span>
             </div>
-            <p class="process-founder" data-i18n="proc_founder">სტუდიას თბილისში ხელმძღვანელობს გიორგი ლოთიშვილი. კომუნიკაცია გაქვთ უშუალოდ იმ ადამიანთან, ვინც აპროექტებს, აწყობს და უვლის თქვენს პროექტს — შუამავლების გარეშე.</p>
+            <p class="process-founder" data-i18n="proc_founder">უშუალოდ სტუდიის დამფუძნებელთან, გიორგი ლოთიშვილთან იმუშავებთ. ის გაგიწევთ კონსულტაციას, ააწყობს პროექტს და გაშვების შემდეგაც იზრუნებს მასზე.</p>
             <div class="process-steps">
               <div class="step-item">
                 <span class="step-num mono">01</span>
@@ -340,13 +291,13 @@
         <div class="section-head reveal">
           <span class="section-index mono" data-i18n="apps_index">03 / საკუთარი პროდუქტები · ATLASSIAN MARKETPLACE პარტნიორი</span>
           <h2 data-i18n="apps_title">Atlassian Cloud აპები</h2>
-          <p class="section-desc" data-i18n="apps_desc">ჩვენი საკუთარი მართვისა და შესაბამისობის ინსტრუმენტები Confluence Cloud-ისთვის. ორივე სრულად Atlassian Forge-ის შიგნით მუშაობს — გარე სერვერის, AI გაზიარებისა და ზედმეტი უფლებების გარეშე.</p>
+          <p class="section-desc" data-i18n="apps_desc">გადაამოწმეთ წესების ცვლილებები და დაამტკიცეთ გვერდები Confluence Cloud-ში. ორივე აპი Atlassian Forge-ში მუშაობს.</p>
         </div>
 
         <div class="showcase-stack">
           <!-- Policy Impact for Confluence -->
           <article class="showcase-card spotlight reveal">
-            <div class="showcase-copy">
+            <div class="showcase-intro">
               <div class="app-header">
                 <img src="../assets/policy-impact-icon.png" alt="Policy Impact for Confluence-ის ხატულა" width="56" height="56" class="app-icon" />
                 <div>
@@ -358,15 +309,31 @@
                 </div>
               </div>
 
-              <p class="app-pricing mono" data-i18n="pi_sub">CONFLUENCE CLOUD · 10 მომხმარებლამდე უფასო · PAID VIA ATLASSIAN</p>
+              <p class="app-pricing mono" data-i18n="pi_sub">უფასოა 10 მომხმარებლამდე · გადახდა Atlassian-ის მეშვეობით</p>
 
-              <p class="app-lead" data-i18n="pi_summary">აკონტროლეთ პოლიტიკის ყოველი ცვლილება დაკავშირებულ სამუშაო ინსტრუქციებზე — არსებითი და სარედაქციო ცვლილებების გამიჯვნით, ვერსიით დადასტურებული გადამოწმებითა და CSV აუდიტით.</p>
+              <p class="app-lead" data-i18n="pi_summary">თუ წესი შეიცვალა, ნახავთ, რომელი ინსტრუქციაა გადასახედი და ვინ გადაამოწმა ის.</p>
+            </div>
 
+            <div class="showcase-media">
+              <div class="media-stage stage-blue">
+                <button type="button" class="window-frame zoom-btn" data-focus-x="0.506" data-left-edge="0.22" data-focus-y="0.45" data-zoom-src="../assets/policy-impact-preview.png?v=2" data-zoom-alt="გადამოწმებული ინსტრუქციის მიმოხილვა Policy Impact for Confluence-ში" aria-label="Policy Impact-ის ეკრანის სურათის გადიდება">
+                  <span class="window-chrome">
+                    <span class="wd"></span><span class="wd"></span><span class="wd"></span>
+                    <span class="window-url mono">Policy Impact</span>
+                    <span class="zoom-badge" data-i18n="zoom_hint">სრული სურათი <svg width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M9 2h5v5M14 2 9 7M7 14H2V9M2 14l5-5"/></svg></span>
+                  </span>
+                  <span class="window-viewport">
+                    <img src="../assets/policy-impact-preview.png?v=2" alt="გადამოწმებული ინსტრუქციის მიმოხილვა Policy Impact for Confluence-ში" width="1012" height="438" loading="lazy" />
+                  </span>
+                </button>
+              </div>
+            </div>
+
+            <div class="showcase-details">
               <ul class="check-list">
-                <li data-i18n="pi_f1">არსებითი წესის ცვლილებებისა და სარედაქციო შესწორებების გამიჯვნა 200-მდე დაკავშირებულ ინსტრუქციაზე.</li>
-                <li data-i18n="pi_f2">სერვერზე გადამოწმებული „განახლებულია“ სტატუსი (პუბლიკაციის დროით) ან დასაბუთებული „ცვლილება არ სჭირდება“.</li>
-                <li data-i18n="pi_f3">საერთო Policies დაფა, პირადი დავალებების სია და RFC 4180 უსაფრთხო Status/History CSV ექსპორტი.</li>
-                <li data-i18n="pi_f4">გვერდის ტექსტს არასდროს ცვლის (მხოლოდ არასავალდებულო @mention კომენტარი), მონაცემების გარე გატანის გარეშე და ავტომატური 7-დღიანი GDPR ანგარიშგებით.</li>
+                <li data-i18n="pi_f1">განასხვავეთ წესის ცვლილება ტექსტის შესწორებისგან 200-მდე დაკავშირებულ ინსტრუქციაში.</li>
+                <li data-i18n="pi_f2">აპი განახლებას გამოქვეყნების დროით ამოწმებს. თუ ცვლილება საჭირო არ არის, მიუთითეთ მიზეზი.</li>
+                <li data-i18n="pi_f3">ნახეთ დავალებები სხვადასხვა სივრციდან და ჩამოტვირთეთ სტატუსები და ისტორია CSV ფორმატში.</li>
               </ul>
 
               <div class="app-actions">
@@ -382,26 +349,11 @@
                 </div>
               </div>
             </div>
-
-            <div class="showcase-media">
-              <div class="media-stage stage-blue">
-                <div class="window-frame">
-                  <div class="window-chrome">
-                    <span class="wd"></span><span class="wd"></span><span class="wd"></span>
-                    <span class="window-url mono">Confluence Cloud · Policy Impact</span>
-                  </div>
-                  <button type="button" class="window-viewport window-viewport-natural zoom-btn" data-zoom-src="../assets/policy-impact-preview.png?v=2" data-zoom-alt="გადამოწმებული ინსტრუქციის მიმოხილვა Policy Impact for Confluence-ში" aria-label="Policy Impact-ის ეკრანის სურათის გადიდება">
-                    <img src="../assets/policy-impact-preview.png?v=2" alt="გადამოწმებული ინსტრუქციის მიმოხილვა Policy Impact for Confluence-ში" width="1012" height="438" loading="lazy" class="fit-natural" />
-                    <span class="zoom-badge mono" data-i18n="zoom_hint">დააწკაპუნეთ გასადიდებლად</span>
-                  </button>
-                </div>
-              </div>
-            </div>
           </article>
 
           <!-- Page Approval Pro for Confluence -->
           <article class="showcase-card showcase-reverse spotlight reveal">
-            <div class="showcase-copy">
+            <div class="showcase-intro">
               <div class="app-header">
                 <img src="../assets/page-approval-icon.png" alt="Page Approval Pro for Confluence-ის ხატულა" width="56" height="56" class="app-icon" />
                 <div>
@@ -413,15 +365,31 @@
                 </div>
               </div>
 
-              <p class="app-pricing mono" data-i18n="pap_sub">CONFLUENCE CLOUD · 10 მომხმარებლამდე უფასო · PAID VIA ATLASSIAN</p>
+              <p class="app-pricing mono" data-i18n="pap_sub">უფასოა 10 მომხმარებლამდე · გადახდა Atlassian-ის მეშვეობით</p>
 
-              <p class="app-lead" data-i18n="pap_summary">მსუბუქი, ვერსიაზე მიბმული გვერდების დამტკიცების სისტემა Confluence Cloud-ისთვის — ვადის გასვლის კონტროლით, სივრცის დაფითა და აუდიტის CSV ექსპორტით.</p>
+              <p class="app-lead" data-i18n="pap_summary">დამტკიცება კონკრეტულ ვერსიას ეხება. ახალი ვერსიის გამოქვეყნებისას წინა დამტკიცება მოძველებულად მოინიშნება.</p>
+            </div>
 
+            <div class="showcase-media">
+              <div class="media-stage stage-emerald">
+                <button type="button" class="window-frame zoom-btn" data-focus-x="0.43" data-focus-y="0.77" data-zoom-src="../assets/page-approval-preview.png?v=2" data-zoom-alt="Page Approval Pro-ს დამტკიცებების დაფა Confluence-ის სივრცეში" aria-label="Page Approval Pro-ს ეკრანის სურათის გადიდება">
+                  <span class="window-chrome">
+                    <span class="wd"></span><span class="wd"></span><span class="wd"></span>
+                    <span class="window-url mono">Page Approvals</span>
+                    <span class="zoom-badge" data-i18n="zoom_hint">სრული სურათი <svg width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M9 2h5v5M14 2 9 7M7 14H2V9M2 14l5-5"/></svg></span>
+                  </span>
+                  <span class="window-viewport">
+                    <img src="../assets/page-approval-preview.png?v=2" alt="Page Approval Pro-ს დამტკიცებების დაფა Confluence-ის სივრცეში" width="1920" height="638" loading="lazy" />
+                  </span>
+                </button>
+              </div>
+            </div>
+
+            <div class="showcase-details">
               <ul class="check-list">
-                <li data-i18n="pap_f1">ვერსიაზე მიბმული დამტკიცება — ახალი რედაქტირებისთანავე გვერდი ავტომატურად მოინიშნება მოძველებულად.</li>
-                <li data-i18n="pap_f2">მიმდინარე სტატუსის ბეჯი გვერდის სათაურის ქვეშ და გადახედვის ვადების კონფიგურაცია.</li>
-                <li data-i18n="pap_f3">სივრცის „Page Approvals“ დაფა სწრაფი ძებნითა და ფილტრებით; კონკრეტული გვერდის Audit Log-იდან CSV ექსპორტით.</li>
-                <li data-i18n="pap_f4">მხოლოდ 4 მინიმალური უფლება: 3 წასაკითხი Confluence უფლება და აპის საკუთარი საცავი — გვერდის შინაარსს არასდროს ცვლის.</li>
+                <li data-i18n="pap_f1">ნახეთ სტატუსი გვერდის სათაურის ქვეშ და დანიშნეთ გადახედვის თარიღი.</li>
+                <li data-i18n="pap_f2">მოძებნეთ გვერდები სათაურით და გაფილტრეთ დამტკიცების სტატუსით.</li>
+                <li data-i18n="pap_f3">გამოიტანეთ თითოეული გვერდის აუდიტის ისტორია ექსპორტზე CSV ფორმატში.</li>
               </ul>
 
               <div class="app-actions">
@@ -434,21 +402,6 @@
                   <a href="https://georgelotishvili.github.io/page-approval-pro/privacy.html" target="_blank" rel="noopener" data-i18n="link_privacy">კონფიდენციალურობა</a>
                   <a href="https://georgelotishvili.github.io/page-approval-pro/eula.html" target="_blank" rel="noopener" data-i18n="link_eula">EULA</a>
                   <a href="https://georgelotishvili.github.io/page-approval-pro/support.html" target="_blank" rel="noopener" data-i18n="link_support">მხარდაჭერა</a>
-                </div>
-              </div>
-            </div>
-
-            <div class="showcase-media">
-              <div class="media-stage stage-emerald">
-                <div class="window-frame">
-                  <div class="window-chrome">
-                    <span class="wd"></span><span class="wd"></span><span class="wd"></span>
-                    <span class="window-url mono">Confluence Cloud · Page Approvals</span>
-                  </div>
-                  <button type="button" class="window-viewport window-viewport-natural zoom-btn" data-zoom-src="../assets/page-approval-preview.png?v=2" data-zoom-alt="Page Approval Pro-ს დამტკიცებების დაფა Confluence-ის სივრცეში" aria-label="Page Approval Pro-ს ეკრანის სურათის გადიდება">
-                    <img src="../assets/page-approval-preview.png?v=2" alt="Page Approval Pro-ს დამტკიცებების დაფა Confluence-ის სივრცეში" width="1920" height="638" loading="lazy" class="fit-natural" />
-                    <span class="zoom-badge mono" data-i18n="zoom_hint">დააწკაპუნეთ გასადიდებლად</span>
-                  </button>
                 </div>
               </div>
             </div>
@@ -513,8 +466,8 @@
 
         <div class="sec-grid">
           <div class="sec-card reveal">
-            <h3 data-i18n="sec_1_t">მონაცემები გარეთ არ გადის</h3>
-            <p data-i18n="sec_1_d">Forge აპებს არ აქვთ გამოცხადებული ან გამოძახებული გარე სერვერები, ბაზები ან ტრეკერები.</p>
+            <h3 data-i18n="sec_1_t">0 გარე სერვერი</h3>
+            <p data-i18n="sec_1_d">ჩვენი Forge აპები მონაცემებს გარე სერვერებზე, მონაცემთა ბაზებსა და ანალიტიკის სისტემებში არ აგზავნიან.</p>
           </div>
           <div class="sec-card reveal">
             <h3 data-i18n="sec_2_t">Atlassian-ის დაშიფვრა</h3>
@@ -540,7 +493,7 @@
           <div class="contact-left">
             <span class="section-index mono" data-i18n="cnt_index">05 / კონტაქტი და მხარდაჭერა</span>
             <h2 data-i18n="cnt_title">დავიწყოთ საუბარი.</h2>
-            <p class="contact-desc" data-i18n="cnt_desc">ახალი საიტისა და პროგრამის შესაკვეთად, Atlassian აპების მხარდაჭერისთვის ან უსაფრთხოების/GDPR საკითხებზე.</p>
+            <p class="contact-desc" data-i18n="cnt_desc">მოგვიყევით, რა პროექტს გეგმავთ. ამავე მისამართზე შეგიძლიათ მოგვწეროთ აპების მხარდაჭერისა და უსაფრთხოების საკითხებზე.</p>
 
             <div class="email-row">
               <a href="mailto:support@naormala.com" class="big-email" id="email-link">support@naormala.com</a>
@@ -557,7 +510,7 @@
 
           <div class="contact-right">
             <a href="mailto:support@naormala.com?subject=Inquiry%20%E2%80%94%20Naormala" class="btn btn-primary btn-full">
-              <span data-i18n="cnt_btn">მოგვწერეთ ელფოსტაზე</span>
+              <span data-i18n="cnt_btn">მოგვწერეთ</span>
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
             </a>
             <div class="support-links-box">
@@ -567,7 +520,7 @@
                 <a href="https://georgelotishvili.github.io/page-approval-pro/support.html" target="_blank" rel="noopener" class="btn btn-glass btn-xs">Page Approval Pro ↗</a>
               </div>
             </div>
-            <p class="contact-note" data-i18n="cnt_note">უსაფრთხოების შეტყობინების ან GDPR წაშლის მოთხოვნისას სათაურში მიუთითეთ აპის სახელი.</p>
+            <p class="contact-note" data-i18n="cnt_note">უსაფრთხოების საკითხზე ან GDPR-ის მიხედვით მონაცემთა წაშლაზე თუ გვწერთ, სათაურში აპის სახელი მიუთითეთ.</p>
           </div>
         </div>
       </div>
@@ -607,10 +560,15 @@
 
   <!-- Screenshot Lightbox -->
   <div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="ეკრანის გადიდებული სურათი">
-    <button type="button" class="lightbox-close" id="lightbox-close" aria-label="გადიდებული სურათის დახურვა">&times;</button>
-    <img id="lightbox-img" src="" alt="" />
+    <div class="lightbox-toolbar">
+      <button type="button" id="lightbox-zoom" aria-controls="lightbox-img">გადიდება</button>
+      <button type="button" class="lightbox-close" id="lightbox-close" aria-label="გადიდებული სურათის დახურვა">&times;</button>
+    </div>
+    <div id="lightbox-canvas" class="lightbox-canvas" tabindex="-1">
+      <img id="lightbox-img" alt="" />
+    </div>
   </div>
 
-  <script src="../script.js?v=4"></script>
+  <script src="../script.js?v=5"></script>
 </body>
 </html>

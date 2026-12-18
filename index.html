@@ -29,7 +29,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Noto+Sans+Georgian:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css?v=4" />
+  <link rel="stylesheet" href="style.css?v=8" />
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -108,64 +108,36 @@
             <span class="pulse-dot" aria-hidden="true"></span>
             <span class="mono" data-i18n="hero_eyebrow">SOFTWARE STUDIO · TBILISI, GEORGIA</span>
           </div>
-          <h1 data-i18n="hero_title">Software built with architectural precision.</h1>
-          <p class="hero-subtitle" data-i18n="hero_subtitle">
-            Naormala is an independent studio building custom websites, web platforms, and business software — alongside our own Confluence Cloud apps designed to keep customer data inside Atlassian.
-          </p>
+          <h1 data-i18n="hero_title">Software built with architectural <span>precision.</span></h1>
+          <p class="hero-subtitle" data-i18n="hero_subtitle">We build web platforms, custom business software and our own apps for Confluence Cloud.</p>
           <div class="hero-actions">
             <a href="#portfolio" class="btn btn-primary">
-              <span data-i18n="hero_cta_work">View Live Projects</span>
+              <span data-i18n="hero_cta_work">View projects</span>
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
             </a>
-            <a href="#apps" class="btn btn-glass" data-i18n="hero_cta_apps">Our Confluence Apps</a>
-            <a href="#contact" class="btn btn-glass hero-order-btn" data-i18n="hero_cta_order">Order a Project</a>
-          </div>
-
-          <div class="hero-metrics">
-            <div class="metric">
-              <span class="metric-val">3</span>
-              <span class="metric-lbl" data-i18n="m1_lbl">Live Websites</span>
-            </div>
-            <div class="metric-sep" aria-hidden="true"></div>
-            <div class="metric">
-              <span class="metric-val">2</span>
-              <span class="metric-lbl" data-i18n="m2_lbl">Apps in Review</span>
-            </div>
-            <div class="metric-sep" aria-hidden="true"></div>
-            <div class="metric">
-              <span class="metric-val">0</span>
-              <span class="metric-lbl" data-i18n="m3_lbl">External App Servers</span>
-            </div>
+            <a href="#contact" class="btn btn-glass" data-i18n="hero_cta_order">Discuss a project</a>
           </div>
         </div>
 
-        <div class="hero-visual reveal is-visible" aria-hidden="true">
+        <div class="hero-visual" aria-hidden="true">
           <div class="visual-stage">
             <img src="assets/hero-glass.webp" alt="" width="1059" height="622" class="hero-art" fetchpriority="high" />
-            <div class="float-chip chip-top">
-              <span class="chip-dot emerald"></span>
-              <div>
-                <span class="chip-title mono" data-i18n="chip_1_t">IN PRODUCTION</span>
-                <span class="chip-sub" data-i18n="chip_1">3 live web platforms</span>
-              </div>
-            </div>
-            <div class="float-chip chip-bottom">
-              <span class="chip-dot blue"></span>
-              <div>
-                <span class="chip-title mono" data-i18n="chip_2_t">CONFLUENCE CLOUD</span>
-                <span class="chip-sub" data-i18n="chip_2">2 apps in review</span>
-              </div>
-            </div>
+            <img src="assets/hero-drawing.svg" class="hero-drawing" alt="" width="1059" height="622" />
           </div>
         </div>
       </div>
 
-      <div class="telemetry-bar">
-        <div class="container telemetry-inner mono">
-          <span data-i18n="tel_1">01 / WEB PLATFORMS</span>
-          <span data-i18n="tel_2">02 / CUSTOM SOFTWARE</span>
-          <span data-i18n="tel_3">03 / AI &amp; AUTOMATION</span>
-          <span class="telemetry-coord">TBS · 41.72° N, 44.78° E</span>
+      <div class="hero-strip">
+        <div class="container hero-metrics">
+          <a class="metric" href="#portfolio">
+            <span class="metric-val">3</span>
+            <span data-i18n="m1_lbl">Live websites</span>
+          </a>
+          <a class="metric" href="#apps">
+            <span class="metric-val">2</span>
+            <span data-i18n="m2_lbl">Apps in review</span>
+          </a>
+          <span class="telemetry-coord mono">TBS · 41.72° N, 44.78° E</span>
         </div>
       </div>
     </section>
@@ -176,12 +148,35 @@
         <div class="section-head reveal">
           <span class="section-index mono" data-i18n="port_index">01 / PORTFOLIO</span>
           <h2 data-i18n="port_title">Selected Web Projects</h2>
-          <p class="section-desc" data-i18n="port_desc">
-            Real, publicly accessible websites and platforms designed and built by Naormala.
-          </p>
+          <p class="section-desc" data-i18n="port_desc">Three projects for architects in Georgia, from exam preparation and certification to an independent design studio.</p>
         </div>
 
         <div class="portfolio-grid">
+          <!-- gipc.ge -->
+          <a href="https://gipc.ge" target="_blank" rel="noopener" class="project-card project-featured reveal">
+            <div class="project-shot">
+              <div class="mini-chrome mini-chrome-dark">
+                <span class="wd"></span><span class="wd"></span><span class="wd"></span>
+                <span class="mini-url mono">gipc.ge</span>
+              </div>
+              <div class="shot-wrap">
+                <img src="assets/gipc-ge.webp" alt="Screenshot of gipc.ge Architect Exam Preparation Platform" width="960" height="600" loading="lazy" />
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="project-tag" data-i18n="p2_tag">Exam &amp; Learning Platform</span>
+                <span class="status-pill status-green" data-i18n="p2_status">Live</span>
+              </div>
+              <h3>GIPC Exam Prep &amp; Courses</h3>
+              <p data-i18n="p2_desc">Architects can study building codes through video lessons, search a question bank and practice both parts of the certification exam.</p>
+              <span class="visit-link">
+                <span data-i18n="visit_gipc">Visit gipc.ge</span>
+                <span aria-hidden="true">↗</span>
+              </span>
+            </div>
+          </a>
+
           <!-- gipc.org.ge -->
           <a href="https://gipc.org.ge" target="_blank" rel="noopener" class="project-card reveal">
             <div class="project-shot">
@@ -199,38 +194,9 @@
                 <span class="status-pill status-amber" data-i18n="p1_status">Live · Test mode</span>
               </div>
               <h3>GIPC Certification Platform</h3>
-              <p data-i18n="p1_desc">
-                Architect certification portal for the Georgian Institute of Professional Certification, featuring an architect registry, applicant portal, and AI assistant.
-              </p>
+              <p data-i18n="p1_desc">A registry, applicant portal and AI assistant for the Georgian Institute of Professional Certification.</p>
               <span class="visit-link">
                 <span data-i18n="visit_site">Visit gipc.org.ge</span>
-                <span aria-hidden="true">↗</span>
-              </span>
-            </div>
-          </a>
-
-          <!-- gipc.ge -->
-          <a href="https://gipc.ge" target="_blank" rel="noopener" class="project-card reveal">
-            <div class="project-shot">
-              <div class="mini-chrome mini-chrome-dark">
-                <span class="wd"></span><span class="wd"></span><span class="wd"></span>
-                <span class="mini-url mono">gipc.ge</span>
-              </div>
-              <div class="shot-wrap">
-                <img src="assets/gipc-ge.webp" alt="Screenshot of gipc.ge Architect Exam Preparation Platform" width="960" height="600" loading="lazy" />
-              </div>
-            </div>
-            <div class="project-body">
-              <div class="project-meta">
-                <span class="project-tag" data-i18n="p2_tag">Exam &amp; Learning Platform</span>
-                <span class="status-pill status-green" data-i18n="p2_status">Live</span>
-              </div>
-              <h3>GIPC Exam Prep &amp; Courses</h3>
-              <p data-i18n="p2_desc">
-                Certification exam preparation platform with theoretical and practical simulations, searchable question bank, building-code video lessons, normative PDFs, and job board.
-              </p>
-              <span class="visit-link">
-                <span data-i18n="visit_gipc">Visit gipc.ge</span>
                 <span aria-hidden="true">↗</span>
               </span>
             </div>
@@ -253,9 +219,7 @@
                 <span class="status-pill status-green" data-i18n="p3_status">Live</span>
               </div>
               <h3>Archub Studio</h3>
-              <p data-i18n="p3_desc">
-                CAD-inspired website for a Tbilisi architectural design, 3D visualization, Decree No. 41 regulatory assessment, and Energy Performance Certificate (EPC) practice.
-              </p>
+              <p data-i18n="p3_desc">A CAD-inspired portfolio for a Tbilisi studio specialising in architecture, 3D visualisation and energy certification.</p>
               <span class="visit-link">
                 <span data-i18n="visit_archub">Visit archub.ge</span>
                 <span aria-hidden="true">↗</span>
@@ -266,72 +230,39 @@
       </div>
     </section>
 
-    <!-- 02 / SERVICES: BENTO GRID -->
+    <!-- 02 / SERVICES -->
     <section id="services" class="section section-muted">
       <div class="container">
         <div class="section-head reveal">
           <span class="section-index mono" data-i18n="srv_index">02 / SERVICES</span>
-          <h2 data-i18n="srv_title">Custom Development &amp; Engineering</h2>
-          <p class="section-desc" data-i18n="srv_desc">
-            We design, engineer, and ship fast websites, specialized web platforms, and internal software tailored to real workflows.
-          </p>
+          <h2 data-i18n="srv_title">What we build</h2>
+          <p class="section-desc" data-i18n="srv_desc">From your public website to the tools your team uses every day.</p>
         </div>
 
         <div class="bento-grid">
-          <div class="bento-card bento-wide bento-featured spotlight reveal">
-            <div class="bento-icon" aria-hidden="true">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
-            </div>
+          <div class="bento-card spotlight reveal">
+            <img class="service-art" src="assets/service-web.svg" width="320" height="156" loading="lazy" alt="" />
             <h3 data-i18n="srv_1_t">Websites &amp; Web Platforms</h3>
-            <p data-i18n="srv_1_d">
-              Responsive company websites, public registries, certification and exam-simulation platforms, and customer portals designed with clean typography, strong performance, and maintainable architecture.
-            </p>
-            <div class="tag-cloud mono">
-              <span data-i18n="t_portals">Portals &amp; Registries</span>
-              <span data-i18n="t_exams">Exam Simulations</span>
-              <span data-i18n="t_corp">Corporate Websites</span>
-              <span data-i18n="t_ai">AI Assistants</span>
-            </div>
+            <p data-i18n="srv_1_d">Company sites, searchable registries and learning platforms with personal accounts and practice exams.</p>
           </div>
 
-          <div class="bento-card bento-narrow spotlight reveal">
-            <div class="bento-icon" aria-hidden="true">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
-            </div>
-            <h3 data-i18n="srv_3_t">AI &amp; Workflow Automation</h3>
-            <p data-i18n="srv_3_d">
-              Domain-specific AI assistants, automated notifications, data processing, and API integrations built to fit directly into your existing websites and internal systems.
-            </p>
-            <div class="tag-cloud tag-cloud-muted mono">
-              <span>API Integrations</span>
-              <span>Smart Search</span>
-              <span>Notifications</span>
-            </div>
+          <div class="bento-card spotlight reveal">
+            <img class="service-art" src="assets/service-automation.svg" width="320" height="156" loading="lazy" alt="" />
+            <h3 data-i18n="srv_3_t">AI &amp; Automation</h3>
+            <p data-i18n="srv_3_d">We connect your systems through APIs and add AI assistants, smart search and automatic notifications.</p>
           </div>
 
-          <div class="bento-card bento-narrow spotlight reveal">
-            <div class="bento-icon" aria-hidden="true">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
-            </div>
-            <h3 data-i18n="srv_2_t">Custom Business Software</h3>
-            <p data-i18n="srv_2_d">
-              Internal workflow systems, document tracking, compliance dashboards, automation tools, and structured CSV/PDF reporting built around how your team actually works.
-            </p>
-            <div class="tag-cloud tag-cloud-muted mono">
-              <span>Dashboards</span>
-              <span>CSV / PDF Reports</span>
-              <span>Role Access</span>
-            </div>
+          <div class="bento-card spotlight reveal">
+            <img class="service-art" src="assets/service-software.svg" width="320" height="156" loading="lazy" alt="" />
+            <h3 data-i18n="srv_2_t">Business Software</h3>
+            <p data-i18n="srv_2_d">Track documents, manage access by role and export reports from one dashboard.</p>
           </div>
 
-          <div class="bento-card bento-wide bento-process spotlight reveal">
+          <div class="bento-process reveal">
             <div class="process-head">
               <h3 data-i18n="proc_title">How We Deliver</h3>
-              <span class="mono process-note" data-i18n="proc_note">DIRECT · FOUNDER-LED</span>
             </div>
-            <p class="process-founder" data-i18n="proc_founder">
-              Founded and led by George Lotishvili in Tbilisi. You work directly with the builder who designs, writes, tests, and maintains your project — no account managers or hand-offs.
-            </p>
+            <p class="process-founder" data-i18n="proc_founder">You work directly with George Lotishvili, the studio founder who designs, builds and maintains your project.</p>
             <div class="process-steps">
               <div class="step-item">
                 <span class="step-num mono">01</span>
@@ -360,15 +291,13 @@
         <div class="section-head reveal">
           <span class="section-index mono" data-i18n="apps_index">03 / OWN PRODUCTS · ATLASSIAN MARKETPLACE PARTNER</span>
           <h2 data-i18n="apps_title">Atlassian Cloud Apps</h2>
-          <p class="section-desc" data-i18n="apps_desc">
-            Our own governance and compliance apps built natively for Confluence Cloud. Both qualify for Runs on Atlassian — zero external backends, no AI data sharing, and strict server-side permission checks.
-          </p>
+          <p class="section-desc" data-i18n="apps_desc">Two Confluence Cloud apps for reviewing policy changes and approving pages. Both run inside Atlassian Forge.</p>
         </div>
 
         <div class="showcase-stack">
           <!-- Policy Impact for Confluence -->
           <article class="showcase-card spotlight reveal">
-            <div class="showcase-copy">
+            <div class="showcase-intro">
               <div class="app-header">
                 <img src="assets/policy-impact-icon.png" alt="Policy Impact for Confluence icon" width="56" height="56" class="app-icon" />
                 <div>
@@ -380,17 +309,31 @@
                 </div>
               </div>
 
-              <p class="app-pricing mono" data-i18n="pi_sub">CONFLUENCE CLOUD · FREE UP TO 10 USERS · PAID VIA ATLASSIAN</p>
+              <p class="app-pricing mono" data-i18n="pi_sub">Free for up to 10 users · Billed via Atlassian</p>
 
-              <p class="app-lead" data-i18n="pi_summary">
-                Track every policy change across linked work instructions and SOPs with material vs. editorial assessments, version-proven verifications, and single-snapshot CSV audit trails.
-              </p>
+              <p class="app-lead" data-i18n="pi_summary">When a policy changes, see which work instructions need review and who has verified them.</p>
+            </div>
 
+            <div class="showcase-media">
+              <div class="media-stage stage-blue">
+                <button type="button" class="window-frame zoom-btn" data-focus-x="0.506" data-left-edge="0.22" data-focus-y="0.45" data-zoom-src="assets/policy-impact-preview.png?v=2" data-zoom-alt="Policy Impact for Confluence dialog showing verified instruction overview" aria-label="Enlarge Policy Impact screenshot">
+                  <span class="window-chrome">
+                    <span class="wd"></span><span class="wd"></span><span class="wd"></span>
+                    <span class="window-url mono">Policy Impact</span>
+                    <span class="zoom-badge" data-i18n="zoom_hint">Full screenshot <svg width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M9 2h5v5M14 2 9 7M7 14H2V9M2 14l5-5"/></svg></span>
+                  </span>
+                  <span class="window-viewport">
+                    <img src="assets/policy-impact-preview.png?v=2" alt="Policy Impact for Confluence dialog showing verified instruction overview" width="1012" height="438" loading="lazy" />
+                  </span>
+                </button>
+              </div>
+            </div>
+
+            <div class="showcase-details">
               <ul class="check-list">
-                <li data-i18n="pi_f1">Separate material rule changes from editorial tweaks atomically across up to 200 linked instructions.</li>
-                <li data-i18n="pi_f2">Server-verified “Updated” confirmations checked against live publication timestamps, or reasoned “No change needed”.</li>
-                <li data-i18n="pi_f3">Cross-space Policies dashboard, personal task queue, and RFC 4180 formula-safe Status &amp; History CSV exports.</li>
-                <li data-i18n="pi_f4">Never modifies page bodies (only optional @mention comments), zero external egress, and automated 7-day GDPR personal data reporting and erasure.</li>
+                <li data-i18n="pi_f1">Distinguish rule changes from wording edits across up to 200 linked instructions.</li>
+                <li data-i18n="pi_f2">Verify updates against publication times or record why no change was needed.</li>
+                <li data-i18n="pi_f3">Track tasks across spaces and export statuses and history as CSV.</li>
               </ul>
 
               <div class="app-actions">
@@ -406,26 +349,11 @@
                 </div>
               </div>
             </div>
-
-            <div class="showcase-media">
-              <div class="media-stage stage-blue">
-                <div class="window-frame">
-                  <div class="window-chrome">
-                    <span class="wd"></span><span class="wd"></span><span class="wd"></span>
-                    <span class="window-url mono">Confluence Cloud · Policy Impact</span>
-                  </div>
-                  <button type="button" class="window-viewport window-viewport-natural zoom-btn" data-zoom-src="assets/policy-impact-preview.png?v=2" data-zoom-alt="Policy Impact for Confluence dialog showing verified instruction overview" aria-label="Enlarge Policy Impact screenshot">
-                    <img src="assets/policy-impact-preview.png?v=2" alt="Policy Impact for Confluence dialog showing verified instruction overview" width="1012" height="438" loading="lazy" class="fit-natural" />
-                    <span class="zoom-badge mono" data-i18n="zoom_hint">Click to enlarge</span>
-                  </button>
-                </div>
-              </div>
-            </div>
           </article>
 
           <!-- Page Approval Pro for Confluence -->
           <article class="showcase-card showcase-reverse spotlight reveal">
-            <div class="showcase-copy">
+            <div class="showcase-intro">
               <div class="app-header">
                 <img src="assets/page-approval-icon.png" alt="Page Approval Pro for Confluence icon" width="56" height="56" class="app-icon" />
                 <div>
@@ -437,17 +365,31 @@
                 </div>
               </div>
 
-              <p class="app-pricing mono" data-i18n="pap_sub">CONFLUENCE CLOUD · FREE UP TO 10 USERS · PAID VIA ATLASSIAN</p>
+              <p class="app-pricing mono" data-i18n="pap_sub">Free for up to 10 users · Billed via Atlassian</p>
 
-              <p class="app-lead" data-i18n="pap_summary">
-                Lightweight, version-locked page approval workflows for Confluence Cloud with review expiry dates, a space-level approvals dashboard, and exportable audit history.
-              </p>
+              <p class="app-lead" data-i18n="pap_summary">Approve a specific page version. When a newer version is published, the old approval is marked as outdated.</p>
+            </div>
 
+            <div class="showcase-media">
+              <div class="media-stage stage-emerald">
+                <button type="button" class="window-frame zoom-btn" data-focus-x="0.43" data-focus-y="0.77" data-zoom-src="assets/page-approval-preview.png?v=2" data-zoom-alt="Page Approval Pro space-level approvals dashboard in Confluence" aria-label="Enlarge Page Approval Pro screenshot">
+                  <span class="window-chrome">
+                    <span class="wd"></span><span class="wd"></span><span class="wd"></span>
+                    <span class="window-url mono">Page Approvals</span>
+                    <span class="zoom-badge" data-i18n="zoom_hint">Full screenshot <svg width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M9 2h5v5M14 2 9 7M7 14H2V9M2 14l5-5"/></svg></span>
+                  </span>
+                  <span class="window-viewport">
+                    <img src="assets/page-approval-preview.png?v=2" alt="Page Approval Pro space-level approvals dashboard in Confluence" width="1920" height="638" loading="lazy" />
+                  </span>
+                </button>
+              </div>
+            </div>
+
+            <div class="showcase-details">
               <ul class="check-list">
-                <li data-i18n="pap_f1">Version-locked approvals that clearly mark pages as outdated whenever a new version is published.</li>
-                <li data-i18n="pap_f2">Live status badge directly under the Confluence page title plus configurable review expiry dates.</li>
-                <li data-i18n="pap_f3">Space-level “Page Approvals” dashboard with instant search and status filters; per-page Audit Log with CSV export.</li>
-                <li data-i18n="pap_f4">Only 4 minimal scopes: 3 read-only Confluence scopes plus the app’s own storage — never modifies Confluence page bodies.</li>
+                <li data-i18n="pap_f1">See the approval status under each page title and set a review date.</li>
+                <li data-i18n="pap_f2">Search a space by page title and filter by approval status.</li>
+                <li data-i18n="pap_f3">Export the audit history for each page as CSV.</li>
               </ul>
 
               <div class="app-actions">
@@ -460,21 +402,6 @@
                   <a href="https://georgelotishvili.github.io/page-approval-pro/privacy.html" target="_blank" rel="noopener" data-i18n="link_privacy">Privacy</a>
                   <a href="https://georgelotishvili.github.io/page-approval-pro/eula.html" target="_blank" rel="noopener" data-i18n="link_eula">EULA</a>
                   <a href="https://georgelotishvili.github.io/page-approval-pro/support.html" target="_blank" rel="noopener" data-i18n="link_support">Support</a>
-                </div>
-              </div>
-            </div>
-
-            <div class="showcase-media">
-              <div class="media-stage stage-emerald">
-                <div class="window-frame">
-                  <div class="window-chrome">
-                    <span class="wd"></span><span class="wd"></span><span class="wd"></span>
-                    <span class="window-url mono">Confluence Cloud · Page Approvals</span>
-                  </div>
-                  <button type="button" class="window-viewport window-viewport-natural zoom-btn" data-zoom-src="assets/page-approval-preview.png?v=2" data-zoom-alt="Page Approval Pro space-level approvals dashboard in Confluence" aria-label="Enlarge Page Approval Pro screenshot">
-                    <img src="assets/page-approval-preview.png?v=2" alt="Page Approval Pro space-level approvals dashboard in Confluence" width="1920" height="638" loading="lazy" class="fit-natural" />
-                    <span class="zoom-badge mono" data-i18n="zoom_hint">Click to enlarge</span>
-                  </button>
                 </div>
               </div>
             </div>
@@ -541,8 +468,8 @@
 
         <div class="sec-grid">
           <div class="sec-card reveal">
-            <h3 data-i18n="sec_1_t">Zero External Egress</h3>
-            <p data-i18n="sec_1_d">No external servers, databases, analytics trackers, or sub-processors are declared or called by our Forge apps.</p>
+            <h3 data-i18n="sec_1_t">Zero External Servers</h3>
+            <p data-i18n="sec_1_d">Our Forge apps never send data to external servers, databases or trackers.</p>
           </div>
           <div class="sec-card reveal">
             <h3 data-i18n="sec_2_t">Atlassian-Managed Encryption</h3>
@@ -569,7 +496,7 @@
             <span class="section-index mono" data-i18n="cnt_index">05 / CONTACT &amp; SUPPORT</span>
             <h2 data-i18n="cnt_title">Start a conversation.</h2>
             <p class="contact-desc" data-i18n="cnt_desc">
-              For discussing a custom website or software project, Atlassian app support, or security and GDPR inquiries.
+              Tell us what you’re planning to build. You can also reach us here for app support, security reports and GDPR requests.
             </p>
 
             <div class="email-row">
@@ -639,10 +566,15 @@
 
   <!-- Screenshot Lightbox -->
   <div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Screenshot preview">
-    <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Close preview">&times;</button>
-    <img id="lightbox-img" src="" alt="" />
+    <div class="lightbox-toolbar">
+      <button type="button" id="lightbox-zoom" aria-controls="lightbox-img">Zoom in</button>
+      <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Close preview">&times;</button>
+    </div>
+    <div id="lightbox-canvas" class="lightbox-canvas" tabindex="-1">
+      <img id="lightbox-img" alt="" />
+    </div>
   </div>
 
-  <script src="script.js?v=4"></script>
+  <script src="script.js?v=5"></script>
 </body>
 </html>

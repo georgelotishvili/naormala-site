@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1059 622" fill="none">
+  <!-- The guides use the glass artwork's native coordinates. -->
+  <defs>
+    <linearGradient id="edge" x1="265" y1="212" x2="752" y2="357" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#65b5ff" stop-opacity=".25"/>
+      <stop offset=".33" stop-color="#c5e8ff"/>
+      <stop offset=".7" stop-color="#639eff" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#abf2ff"/>
+    </linearGradient>
+    <linearGradient id="mark" x1="18" x2="46" y1="19" y2="45" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff"/>
+      <stop offset=".65" stop-color="#c5e9ff"/>
+      <stop offset="1" stop-color="#70bbff"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#4da6ff" stop-opacity=".48"/>
+      <stop offset="1" stop-color="#225eff" stop-opacity="0"/>
+    </radialGradient>
+    <g id="tick" stroke="#8fc9ff" stroke-width="1.5">
+      <path d="M-8 0H8M0-8V8"/>
+    </g>
+    <g id="point">
+      <circle r="20" fill="url(#glow)"/>
+      <circle r="3.2" fill="#c1f3ff"/>
+    </g>
+  </defs>
+  <g stroke="#70affc" stroke-width="1.1" opacity=".38" stroke-dasharray="5 7">
+    <path d="M130 453 815 58M248 558 924 168M173 102 931 540M144 258 661 557"/>
+    <path d="M189 138V479M872 183V550M354 55V118M635 83V156M704 524V586"/>
+    <path d="M187 227 187 321 270 370M784 252V327L867 376M415 482V535L571 445"/>
+    <path d="M262 391V441L416 530 786 316 786 257"/>
+  </g>
+  <g opacity=".78">
+    <use href="#tick" x="189" y="419"/><use href="#tick" x="872" y="198"/>
+    <use href="#tick" x="635" y="83"/><use href="#tick" x="354" y="68"/>
+    <use href="#tick" x="704" y="571"/><use href="#tick" x="416" y="530"/>
+  </g>
+  <g stroke="#82beff" stroke-width="1" opacity=".6">
+    <path d="M305 95 141 190M289 86 338 114M126 181 176 210M140 182l2 16M304 87l2 16"/>
+    <path d="M824 125 943 194M809 134l31-18M928 203l31-18M824 117v16M943 186v16"/>
+    <path d="M786 456 902 389M786 448v16M902 381v16"/>
+  </g>
+  <g stroke="url(#edge)" stroke-width="1.6" stroke-linejoin="round">
+    <path d="M269 370 624 161Q634 155 646 161L781 238Q790 243 780 249L426 455Q416 461 405 455L269 379Q259 374 269 370Z"/>
+    <path opacity=".63" d="M192 210 346 122Q354 117 363 122L431 161Q442 167 430 173L278 260Q270 264 262 260L192 221Q184 216 192 210Z"/>
+    <path opacity=".68" d="M630 454 782 368Q789 365 797 369L867 408Q876 414 867 419L714 507Q705 512 697 507L630 465Q620 459 630 454Z"/>
+  </g>
+  <ellipse cx="526" cy="308" rx="211" ry="95" fill="url(#glow)" opacity=".7" transform="rotate(-29 526 308)"/>
+  <!-- Same mark as the favicon, projected onto the centre plane. -->
+  <g transform="translate(525 311) matrix(3.15 -1.82 3.15 1.82 0 0) translate(-32 -32)">
+    <path d="M18 45V19h5.4l17.2 19.6V19H46v26h-5.4L23.4 25.4V45H18z" fill="url(#mark)"/>
+    <circle cx="46" cy="19" r="3.6" fill="#47eabe"/>
+  </g>
+  <use href="#point" x="355" y="223"/><use href="#point" x="704" y="420"/>
+  <use href="#point" x="635" y="157"/><use href="#point" x="415" y="459"/>
+</svg>
