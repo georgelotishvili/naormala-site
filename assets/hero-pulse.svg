@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1059 622" fill="none">
+  <defs>
+    <!-- The two routes trace the light lines in hero-glass.webp. Normalized
+         lengths let the same short pulse travel along either curve. -->
+    <path id="upper" pathLength="100" d="M355 223 437 270 C481 296 560 295 607 268 L716 203"/>
+    <path id="lower" pathLength="100" d="M325 420 424 362 C470 335 551 333 601 361 L704 420"/>
+    <filter id="bloom" x="-15%" y="-50%" width="130%" height="200%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="4.5"/>
+    </filter>
+  </defs>
+  <style>
+    .signal {
+      opacity: 0;
+      stroke-linecap: round;
+      animation: transmit 10s linear infinite;
+    }
+    .signal.lower { animation-delay: 5s; }
+    @keyframes transmit {
+      0% { stroke-dashoffset: 1; opacity: 0; }
+      4%, 29% { opacity: .92; }
+      36%, 100% { stroke-dashoffset: -108; opacity: 0; }
+    }
+  </style>
+  <!-- A diffuse glow, tapered trail and bright tip share one dash offset. -->
+  <g class="signal">
+    <use href="#upper" stroke="#4db6ff" stroke-width="11" stroke-dasharray="0 116 4 0" filter="url(#bloom)"/>
+    <use href="#upper" stroke="#8bdcff" stroke-width="2" stroke-dasharray="0 113 7 0"/>
+    <use href="#upper" stroke="#f0fcff" stroke-width="5" stroke-dasharray=".3 119.7"/>
+  </g>
+  <g class="signal lower">
+    <use href="#lower" stroke="#42cdff" stroke-width="11" stroke-dasharray="0 116 4 0" filter="url(#bloom)"/>
+    <use href="#lower" stroke="#8be8ff" stroke-width="2" stroke-dasharray="0 113 7 0"/>
+    <use href="#lower" stroke="#edffff" stroke-width="5" stroke-dasharray=".3 119.7"/>
+  </g>
+</svg>

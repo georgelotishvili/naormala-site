@@ -1,15 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="7161.34 7161.34 52250.43 52250.43">
   <defs>
-    <linearGradient id="bg" x1="4" y1="2" x2="60" y2="62" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0B1936"/>
-      <stop offset="100%" stop-color="#1D4ED8"/>
+    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#639EFF"/>
+      <stop offset="1" stop-color="#B6DEFF"/>
     </linearGradient>
-    <linearGradient id="ring" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#60A5FA" stop-opacity="0.7"/>
-      <stop offset="100%" stop-color="#10B981" stop-opacity="0.5"/>
+    <linearGradient id="aqua" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#94EFDF"/>
+      <stop offset="1" stop-color="#43C9C1"/>
     </linearGradient>
   </defs>
-  <rect x="1" y="1" width="62" height="62" rx="15" fill="url(#bg)" stroke="url(#ring)" stroke-width="1.5"/>
-  <path d="M18 45V19h5.4l17.2 19.6V19H46v26h-5.4L23.4 25.4V45H18z" fill="#FFFFFF"/>
-  <circle cx="46" cy="19" r="3.6" fill="#10B981"/>
+  <polygon fill="url(#aqua)" points="59411.76,59411.75 7161.35,59411.75 52029.03,48641.38 43944.78,14963.65 59411.77,14963.65"/>
+  <polygon fill="url(#blue)" points="7161.35,7161.34 59411.76,7161.34 14544.08,17931.71 22628.33,51609.44 7161.34,51609.44"/>
 </svg>

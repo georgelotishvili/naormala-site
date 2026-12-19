@@ -7,11 +7,6 @@
       <stop offset=".7" stop-color="#639eff" stop-opacity=".35"/>
       <stop offset="1" stop-color="#abf2ff"/>
     </linearGradient>
-    <linearGradient id="mark" x1="18" x2="46" y1="19" y2="45" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#fff"/>
-      <stop offset=".65" stop-color="#c5e9ff"/>
-      <stop offset="1" stop-color="#70bbff"/>
-    </linearGradient>
     <radialGradient id="glow">
       <stop stop-color="#4da6ff" stop-opacity=".48"/>
       <stop offset="1" stop-color="#225eff" stop-opacity="0"/>
@@ -46,11 +41,6 @@
     <path opacity=".68" d="M630 454 782 368Q789 365 797 369L867 408Q876 414 867 419L714 507Q705 512 697 507L630 465Q620 459 630 454Z"/>
   </g>
   <ellipse cx="526" cy="308" rx="211" ry="95" fill="url(#glow)" opacity=".7" transform="rotate(-29 526 308)"/>
-  <!-- Same mark as the favicon, projected onto the centre plane. -->
-  <g transform="translate(525 311) matrix(3.15 -1.82 3.15 1.82 0 0) translate(-32 -32)">
-    <path d="M18 45V19h5.4l17.2 19.6V19H46v26h-5.4L23.4 25.4V45H18z" fill="url(#mark)"/>
-    <circle cx="46" cy="19" r="3.6" fill="#47eabe"/>
-  </g>
   <use href="#point" x="355" y="223"/><use href="#point" x="704" y="420"/>
   <use href="#point" x="635" y="157"/><use href="#point" x="415" y="459"/>
 </svg>

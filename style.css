@@ -181,9 +181,8 @@ code {
 }
 
 .brand-mark {
-  width: 32px;
-  height: 32px;
-  border-radius: 8px;
+  width: 28px;
+  height: 28px;
 }
 
 .nav {
@@ -464,7 +463,7 @@ html[lang="ka"] .hero h1 {
   transform: translateX(3px);
 }
 
-/* Both layers share the same coordinate system, including during motion. */
+/* The glass and drawing move together in the 1059 × 622 artwork. */
 .hero-visual {
   display: grid;
   justify-items: center;
@@ -493,6 +492,14 @@ html[lang="ka"] .hero h1 {
 
 @media (prefers-reduced-motion: no-preference) {
   .visual-stage { animation: glass-rise 11s ease-in-out infinite; }
+
+  /* Gate the animated SVG here so it follows the page's motion preference. */
+  .visual-stage::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: url('assets/hero-pulse.svg') center / contain no-repeat;
+  }
 }
 
 @keyframes glass-rise {
@@ -1864,7 +1871,7 @@ body.lightbox-open {
 @media (max-width: 600px) {
   .header-inner { gap: 8px; height: 62px; }
   .brand { gap: 7px; font-size: .98rem; }
-  .brand-mark { width: 28px; height: 28px; border-radius: 7px; }
+  .brand-mark { width: 24px; height: 24px; }
   .header-actions { gap: 8px; }
   .lang-switch { padding: 2px; }
   .lang-btn { padding: 5px 9px; font-size: .71rem; }
@@ -1918,7 +1925,6 @@ body.lightbox-open {
 
 @media (max-width: 359px) {
   .brand { font-size: .9rem; }
-  .brand-mark { width: 24px; height: 24px; }
   .hero-actions { grid-template-columns: 1fr; }
   .hero-actions .btn { font-size: .85rem; }
   .hero h1 { font-size: 1.9rem; }
