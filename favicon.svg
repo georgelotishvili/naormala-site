@@ -1,14 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="7161.34 7161.34 52250.43 52250.43">
-  <defs>
-    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#639EFF"/>
-      <stop offset="1" stop-color="#B6DEFF"/>
-    </linearGradient>
-    <linearGradient id="aqua" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#94EFDF"/>
-      <stop offset="1" stop-color="#43C9C1"/>
-    </linearGradient>
-  </defs>
-  <polygon fill="url(#aqua)" points="59411.76,59411.75 7161.35,59411.75 52029.03,48641.38 43944.78,14963.65 59411.77,14963.65"/>
-  <polygon fill="url(#blue)" points="7161.35,7161.34 59411.76,7161.34 14544.08,17931.71 22628.33,51609.44 7161.34,51609.44"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-30 -30 501.51 501.51">
+  <rect x="-30" y="-30" width="501.51" height="501.51" fill="#050914"/>
+  <polygon fill="white" points="-0,0 441.51,0 63.64,63.64 105.09,376.64 -0,394.34"/>
+  <polygon fill="#4DECCF" points="441.51,441.51 0,441.51 377.87,377.87 336.43,64.87 441.51,47.17"/>
 </svg>
