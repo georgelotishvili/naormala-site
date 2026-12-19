@@ -148,16 +148,18 @@ code {
   left: 0;
   right: 0;
   z-index: 100;
-  background: rgba(5, 9, 20, 0.36);
-  backdrop-filter: blur(16px);
-  -webkit-backdrop-filter: blur(16px);
-  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
-  transition: background 0.2s ease, border-color 0.2s ease;
+  background-color: #2b3037;
+  background-image:
+    linear-gradient(112deg, transparent 2%, rgba(215, 228, 245, 0.09) 23%, transparent 49%, rgba(215, 228, 245, 0.06) 81%, transparent 100%),
+    linear-gradient(rgba(255, 255, 255, 0.055), transparent 50%, rgba(0, 0, 0, 0.1));
+  border-bottom: 1px solid rgba(209, 224, 241, 0.24);
+  box-shadow: inset 0 1px rgba(255, 255, 255, 0.12);
+  transition: background-color 0.2s ease, border-color 0.2s ease;
 }
 
 .site-header.scrolled {
-  background: rgba(5, 9, 20, 0.92);
-  border-bottom-color: rgba(255, 255, 255, 0.12);
+  background-color: #252a31;
+  border-bottom-color: rgba(209, 224, 241, 0.18);
 }
 
 .header-inner {
@@ -193,7 +195,7 @@ code {
 
 .nav a {
   position: relative;
-  color: rgba(226, 232, 240, 0.78);
+  color: #d5dbe4;
   font-size: 0.89rem;
   font-weight: 500;
   transition: color 0.16s ease;
@@ -237,7 +239,7 @@ code {
   justify-content: center;
   border: 0;
   background: transparent;
-  color: rgba(226, 232, 240, 0.78);
+  color: #d5dbe4;
   font-family: var(--font-body);
   font-size: 0.75rem;
   font-weight: 600;
@@ -306,7 +308,7 @@ code {
 .mobile-menu {
   display: none;
   border-top: 1px solid var(--line-dark);
-  background: var(--obsidian);
+  background: #292e35;
 }
 
 .mobile-menu[hidden] {
