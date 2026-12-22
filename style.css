@@ -586,6 +586,14 @@ html[lang="ka"] .hero h1 {
   box-shadow: 0 1px 0 rgba(255, 255, 255, 0.2) inset, 0 12px 28px rgba(37, 99, 235, 0.46);
 }
 
+.btn-primary.btn-sm {
+  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.2) inset, 0 4px 14px rgba(37, 99, 235, 0.24);
+}
+
+.btn-primary.btn-sm:hover {
+  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.2) inset, 0 6px 18px rgba(37, 99, 235, 0.34);
+}
+
 .btn-glass {
   background: rgba(255, 255, 255, 0.07);
   border-color: var(--line-dark-2);
@@ -803,6 +811,12 @@ html[lang="ka"] .section h2 {
   background: var(--amber-soft);
   color: var(--amber-dark);
   border: 1px solid #fde68a;
+}
+
+.pill-cobalt {
+  background: var(--cobalt-soft);
+  color: var(--cobalt-hover);
+  border: 1px solid var(--cobalt-border);
 }
 
 .app-header h3 {
